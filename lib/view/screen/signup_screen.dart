@@ -91,7 +91,7 @@ class _SignupScreenState extends State<SignupScreen> {
                     CustomTextField(
                       label: "Password",
                       hint: "••••••••",
-                      keyboardType: TextInputType.visiblePassword,
+                      keyboardType: TextInputType.number,
                       controller: passwordController,
                       obscureText: viewModel.hidePassword,
                       errorText: viewModel.passwordError,
